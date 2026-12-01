@@ -5,17 +5,17 @@
 Tracking top GitHub devs in 🇿🇼 Zimbabwe by followers. Updated daily.
 
 <!-- START LEADERBOARD -->
-**Last updated:** 2026-11-30 14:56 UTC  
+**Last updated:** 2026-12-01 22:17 UTC  
 
 | Rank | Username | Followers | Public Repos | Profile |
 |------|----------|-----------|--------------|---------|
-| 1 | `AyuGram` | 6713 | 10 | [🔗](https://github.com/AyuGram) |
-| 2 | `sehmaluva` | 1293 | 39 | [🔗](https://github.com/sehmaluva) |
+| 1 | `AyuGram` | 6724 | 10 | [🔗](https://github.com/AyuGram) |
+| 2 | `sehmaluva` | 1291 | 39 | [🔗](https://github.com/sehmaluva) |
 | 3 | `mrfr8nk` | 621 | 98 | [🔗](https://github.com/mrfr8nk) |
-| 4 | `nelsonnzou-crypt` | 600 | 43 | [🔗](https://github.com/nelsonnzou-crypt) |
-| 5 | `KnowledgeSeeker101-bit` | 459 | 9 | [🔗](https://github.com/KnowledgeSeeker101-bit) |
+| 4 | `nelsonnzou-crypt` | 599 | 43 | [🔗](https://github.com/nelsonnzou-crypt) |
+| 5 | `KnowledgeSeeker101-bit` | 456 | 9 | [🔗](https://github.com/KnowledgeSeeker101-bit) |
 | 6 | `mrxdking` | 258 | 40 | [🔗](https://github.com/mrxdking) |
-| 7 | `kculz` | 197 | 66 | [🔗](https://github.com/kculz) |
+| 7 | `kculz` | 196 | 66 | [🔗](https://github.com/kculz) |
 | 8 | `skyridertk` | 196 | 46 | [🔗](https://github.com/skyridertk) |
 | 9 | `blessing-mufaro` | 187 | 26 | [🔗](https://github.com/blessing-mufaro) |
 | 10 | `alistairholmes` | 183 | 113 | [🔗](https://github.com/alistairholmes) |
@@ -29,9 +29,9 @@ Tracking top GitHub devs in 🇿🇼 Zimbabwe by followers. Updated daily.
 | 18 | `Ju99ernaut` | 111 | 89 | [🔗](https://github.com/Ju99ernaut) |
 | 19 | `zim-bot` | 110 | 10 | [🔗](https://github.com/zim-bot) |
 | 20 | `NyashaKays` | 102 | 24 | [🔗](https://github.com/NyashaKays) |
-| 21 | `ibnufaqih77` | 101 | 1 | [🔗](https://github.com/ibnufaqih77) |
-| 22 | `ronna` | 101 | 38 | [🔗](https://github.com/ronna) |
-| 23 | `terrameijar` | 100 | 50 | [🔗](https://github.com/terrameijar) |
+| 21 | `terrameijar` | 101 | 50 | [🔗](https://github.com/terrameijar) |
+| 22 | `ibnufaqih77` | 101 | 1 | [🔗](https://github.com/ibnufaqih77) |
+| 23 | `ronna` | 101 | 38 | [🔗](https://github.com/ronna) |
 | 24 | `xeroxzen` | 97 | 124 | [🔗](https://github.com/xeroxzen) |
 | 25 | `Amen-Musingarimi` | 93 | 90 | [🔗](https://github.com/Amen-Musingarimi) |
 | 26 | `sibandadonty` | 88 | 3 | [🔗](https://github.com/sibandadonty) |
@@ -52,7 +52,7 @@ Tracking top GitHub devs in 🇿🇼 Zimbabwe by followers. Updated daily.
 | 41 | `nia-cloud-official` | 63 | 63 | [🔗](https://github.com/nia-cloud-official) |
 | 42 | `TaqsBlaze` | 62 | 87 | [🔗](https://github.com/TaqsBlaze) |
 | 43 | `codewithkin` | 62 | 141 | [🔗](https://github.com/codewithkin) |
-| 44 | `TheGodOfAwesome` | 62 | 173 | [🔗](https://github.com/TheGodOfAwesome) |
+| 44 | `TheGodOfAwesome` | 61 | 173 | [🔗](https://github.com/TheGodOfAwesome) |
 | 45 | `Bshata` | 57 | 9 | [🔗](https://github.com/Bshata) |
 | 46 | `phoscoder` | 57 | 46 | [🔗](https://github.com/phoscoder) |
 | 47 | `mchigangawa` | 56 | 43 | [🔗](https://github.com/mchigangawa) |
