@@ -5,18 +5,18 @@
 Tracking top GitHub devs in 🇿🇼 Zimbabwe by followers. Updated daily.
 
 <!-- START LEADERBOARD -->
-**Last updated:** 2026-12-06 12:55 UTC  
+**Last updated:** 2026-12-07 14:45 UTC  
 
 | Rank | Username | Followers | Public Repos | Profile |
 |------|----------|-----------|--------------|---------|
-| 1 | `AyuGram` | 6752 | 10 | [🔗](https://github.com/AyuGram) |
-| 2 | `sehmaluva` | 1292 | 39 | [🔗](https://github.com/sehmaluva) |
+| 1 | `AyuGram` | 6761 | 10 | [🔗](https://github.com/AyuGram) |
+| 2 | `sehmaluva` | 1294 | 39 | [🔗](https://github.com/sehmaluva) |
 | 3 | `mrfr8nk` | 623 | 98 | [🔗](https://github.com/mrfr8nk) |
-| 4 | `nelsonnzou-crypt` | 594 | 43 | [🔗](https://github.com/nelsonnzou-crypt) |
-| 5 | `KnowledgeSeeker101-bit` | 461 | 9 | [🔗](https://github.com/KnowledgeSeeker101-bit) |
+| 4 | `nelsonnzou-crypt` | 593 | 43 | [🔗](https://github.com/nelsonnzou-crypt) |
+| 5 | `KnowledgeSeeker101-bit` | 462 | 9 | [🔗](https://github.com/KnowledgeSeeker101-bit) |
 | 6 | `mrxdking` | 258 | 40 | [🔗](https://github.com/mrxdking) |
-| 7 | `kculz` | 199 | 66 | [🔗](https://github.com/kculz) |
-| 8 | `skyridertk` | 195 | 46 | [🔗](https://github.com/skyridertk) |
+| 7 | `kculz` | 200 | 66 | [🔗](https://github.com/kculz) |
+| 8 | `skyridertk` | 194 | 46 | [🔗](https://github.com/skyridertk) |
 | 9 | `blessing-mufaro` | 187 | 26 | [🔗](https://github.com/blessing-mufaro) |
 | 10 | `alistairholmes` | 183 | 113 | [🔗](https://github.com/alistairholmes) |
 | 11 | `sirx2713` | 170 | 525 | [🔗](https://github.com/sirx2713) |
@@ -32,11 +32,11 @@ Tracking top GitHub devs in 🇿🇼 Zimbabwe by followers. Updated daily.
 | 21 | `terrameijar` | 101 | 50 | [🔗](https://github.com/terrameijar) |
 | 22 | `ibnufaqih77` | 101 | 1 | [🔗](https://github.com/ibnufaqih77) |
 | 23 | `ronna` | 101 | 38 | [🔗](https://github.com/ronna) |
-| 24 | `xeroxzen` | 98 | 126 | [🔗](https://github.com/xeroxzen) |
+| 24 | `xeroxzen` | 98 | 127 | [🔗](https://github.com/xeroxzen) |
 | 25 | `Amen-Musingarimi` | 94 | 90 | [🔗](https://github.com/Amen-Musingarimi) |
 | 26 | `sibandadonty` | 88 | 3 | [🔗](https://github.com/sibandadonty) |
 | 27 | `123nicky` | 87 | 7 | [🔗](https://github.com/123nicky) |
-| 28 | `Cod3Uchiha` | 85 | 32 | [🔗](https://github.com/Cod3Uchiha) |
+| 28 | `Cod3Uchiha` | 85 | 33 | [🔗](https://github.com/Cod3Uchiha) |
 | 29 | `brighton0102` | 84 | 59 | [🔗](https://github.com/brighton0102) |
 | 30 | `kukuthecoder` | 84 | 7 | [🔗](https://github.com/kukuthecoder) |
 | 31 | `thando544` | 84 | 18 | [🔗](https://github.com/thando544) |
@@ -52,7 +52,7 @@ Tracking top GitHub devs in 🇿🇼 Zimbabwe by followers. Updated daily.
 | 41 | `codewithkin` | 63 | 140 | [🔗](https://github.com/codewithkin) |
 | 42 | `nia-cloud-official` | 63 | 63 | [🔗](https://github.com/nia-cloud-official) |
 | 43 | `TaqsBlaze` | 61 | 87 | [🔗](https://github.com/TaqsBlaze) |
-| 44 | `TheGodOfAwesome` | 61 | 173 | [🔗](https://github.com/TheGodOfAwesome) |
+| 44 | `TheGodOfAwesome` | 60 | 173 | [🔗](https://github.com/TheGodOfAwesome) |
 | 45 | `Westruva` | 59 | 51 | [🔗](https://github.com/Westruva) |
 | 46 | `phoscoder` | 58 | 46 | [🔗](https://github.com/phoscoder) |
 | 47 | `Bshata` | 57 | 9 | [🔗](https://github.com/Bshata) |
@@ -69,7 +69,7 @@ Tracking top GitHub devs in 🇿🇼 Zimbabwe by followers. Updated daily.
 | 58 | `ivanov660` | 47 | 5 | [🔗](https://github.com/ivanov660) |
 | 59 | `VincentMugondora` | 46 | 123 | [🔗](https://github.com/VincentMugondora) |
 | 60 | `cliffordgama` | 46 | 25 | [🔗](https://github.com/cliffordgama) |
-| 61 | `PraiseTechzw` | 46 | 183 | [🔗](https://github.com/PraiseTechzw) |
+| 61 | `PraiseTechzw` | 46 | 184 | [🔗](https://github.com/PraiseTechzw) |
 | 62 | `terencetachiona` | 46 | 29 | [🔗](https://github.com/terencetachiona) |
 | 63 | `tyfahpundo` | 46 | 81 | [🔗](https://github.com/tyfahpundo) |
 | 64 | `AdornChoga` | 45 | 28 | [🔗](https://github.com/AdornChoga) |
@@ -91,18 +91,18 @@ Tracking top GitHub devs in 🇿🇼 Zimbabwe by followers. Updated daily.
 | 80 | `gwokudasam` | 37 | 287 | [🔗](https://github.com/gwokudasam) |
 | 81 | `KupaMakunura` | 37 | 27 | [🔗](https://github.com/KupaMakunura) |
 | 82 | `KumaloWilson` | 36 | 211 | [🔗](https://github.com/KumaloWilson) |
-| 83 | `lordememphis` | 36 | 20 | [🔗](https://github.com/lordememphis) |
-| 84 | `bmukorera` | 36 | 29 | [🔗](https://github.com/bmukorera) |
+| 83 | `bmukorera` | 36 | 29 | [🔗](https://github.com/bmukorera) |
+| 84 | `lordememphis` | 36 | 20 | [🔗](https://github.com/lordememphis) |
 | 85 | `richard-muvirimi` | 35 | 52 | [🔗](https://github.com/richard-muvirimi) |
 | 86 | `jowner46` | 35 | 0 | [🔗](https://github.com/jowner46) |
 | 87 | `rbryanben` | 35 | 19 | [🔗](https://github.com/rbryanben) |
 | 88 | `TendayiKunaka` | 35 | 11 | [🔗](https://github.com/TendayiKunaka) |
 | 89 | `chinyavadav` | 35 | 36 | [🔗](https://github.com/chinyavadav) |
-| 90 | `Jindantesparda` | 34 | 65 | [🔗](https://github.com/Jindantesparda) |
-| 91 | `Bongani-io` | 34 | 11 | [🔗](https://github.com/Bongani-io) |
-| 92 | `omryzw` | 34 | 47 | [🔗](https://github.com/omryzw) |
-| 93 | `Ngonie-x` | 34 | 46 | [🔗](https://github.com/Ngonie-x) |
-| 94 | `FRESHKID105` | 33 | 9 | [🔗](https://github.com/FRESHKID105) |
+| 90 | `Bongani-io` | 34 | 11 | [🔗](https://github.com/Bongani-io) |
+| 91 | `omryzw` | 34 | 47 | [🔗](https://github.com/omryzw) |
+| 92 | `Ngonie-x` | 34 | 46 | [🔗](https://github.com/Ngonie-x) |
+| 93 | `FRESHKID105` | 33 | 9 | [🔗](https://github.com/FRESHKID105) |
+| 94 | `Jindantesparda` | 33 | 65 | [🔗](https://github.com/Jindantesparda) |
 | 95 | `engbnyarambi` | 33 | 8 | [🔗](https://github.com/engbnyarambi) |
 | 96 | `TheArtifulProgrammer` | 33 | 63 | [🔗](https://github.com/TheArtifulProgrammer) |
 | 97 | `immachakata` | 33 | 27 | [🔗](https://github.com/immachakata) |
