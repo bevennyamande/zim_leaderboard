@@ -5,24 +5,24 @@
 Tracking top GitHub devs in 🇿🇼 Zimbabwe by followers. Updated daily.
 
 <!-- START LEADERBOARD -->
-**Last updated:** 2026-12-18 10:21 UTC  
+**Last updated:** 2026-12-19 09:53 UTC  
 
 | Rank | Username | Followers | Public Repos | Profile |
 |------|----------|-----------|--------------|---------|
-| 1 | `AyuGram` | 6847 | 10 | [🔗](https://github.com/AyuGram) |
-| 2 | `sehmaluva` | 1295 | 39 | [🔗](https://github.com/sehmaluva) |
-| 3 | `mrfr8nk` | 625 | 105 | [🔗](https://github.com/mrfr8nk) |
+| 1 | `AyuGram` | 6852 | 10 | [🔗](https://github.com/AyuGram) |
+| 2 | `sehmaluva` | 1296 | 39 | [🔗](https://github.com/sehmaluva) |
+| 3 | `mrfr8nk` | 625 | 106 | [🔗](https://github.com/mrfr8nk) |
 | 4 | `nelsonnzou-crypt` | 594 | 43 | [🔗](https://github.com/nelsonnzou-crypt) |
-| 5 | `KnowledgeSeeker101-bit` | 465 | 9 | [🔗](https://github.com/KnowledgeSeeker101-bit) |
-| 6 | `mrxdking` | 257 | 40 | [🔗](https://github.com/mrxdking) |
-| 7 | `kculz` | 198 | 66 | [🔗](https://github.com/kculz) |
+| 5 | `KnowledgeSeeker101-bit` | 466 | 9 | [🔗](https://github.com/KnowledgeSeeker101-bit) |
+| 6 | `mrxdking` | 257 | 41 | [🔗](https://github.com/mrxdking) |
+| 7 | `kculz` | 199 | 66 | [🔗](https://github.com/kculz) |
 | 8 | `skyridertk` | 193 | 46 | [🔗](https://github.com/skyridertk) |
 | 9 | `blessing-mufaro` | 187 | 26 | [🔗](https://github.com/blessing-mufaro) |
 | 10 | `alistairholmes` | 183 | 114 | [🔗](https://github.com/alistairholmes) |
 | 11 | `DonnC` | 169 | 107 | [🔗](https://github.com/DonnC) |
 | 12 | `sirx2713` | 168 | 525 | [🔗](https://github.com/sirx2713) |
 | 13 | `protendai` | 166 | 7 | [🔗](https://github.com/protendai) |
-| 14 | `kudak3` | 158 | 25 | [🔗](https://github.com/kudak3) |
+| 14 | `kudak3` | 157 | 25 | [🔗](https://github.com/kudak3) |
 | 15 | `Elisvobs` | 148 | 39 | [🔗](https://github.com/Elisvobs) |
 | 16 | `michaeldera` | 129 | 35 | [🔗](https://github.com/michaeldera) |
 | 17 | `zinyando` | 121 | 101 | [🔗](https://github.com/zinyando) |
@@ -31,9 +31,9 @@ Tracking top GitHub devs in 🇿🇼 Zimbabwe by followers. Updated daily.
 | 20 | `NyashaKays` | 102 | 25 | [🔗](https://github.com/NyashaKays) |
 | 21 | `terrameijar` | 101 | 50 | [🔗](https://github.com/terrameijar) |
 | 22 | `ibnufaqih77` | 101 | 1 | [🔗](https://github.com/ibnufaqih77) |
-| 23 | `ronna` | 99 | 38 | [🔗](https://github.com/ronna) |
+| 23 | `ronna` | 100 | 38 | [🔗](https://github.com/ronna) |
 | 24 | `xeroxzen` | 99 | 127 | [🔗](https://github.com/xeroxzen) |
-| 25 | `Amen-Musingarimi` | 93 | 90 | [🔗](https://github.com/Amen-Musingarimi) |
+| 25 | `Amen-Musingarimi` | 92 | 90 | [🔗](https://github.com/Amen-Musingarimi) |
 | 26 | `sibandadonty` | 88 | 3 | [🔗](https://github.com/sibandadonty) |
 | 27 | `123nicky` | 87 | 7 | [🔗](https://github.com/123nicky) |
 | 28 | `Cod3Uchiha` | 85 | 36 | [🔗](https://github.com/Cod3Uchiha) |
@@ -45,8 +45,8 @@ Tracking top GitHub devs in 🇿🇼 Zimbabwe by followers. Updated daily.
 | 34 | `PrettyR` | 78 | 10 | [🔗](https://github.com/PrettyR) |
 | 35 | `loktioncode` | 78 | 228 | [🔗](https://github.com/loktioncode) |
 | 36 | `Dalu-Buhle` | 69 | 21 | [🔗](https://github.com/Dalu-Buhle) |
-| 37 | `RHavar` | 63 | 19 | [🔗](https://github.com/RHavar) |
-| 38 | `codewithkin` | 63 | 140 | [🔗](https://github.com/codewithkin) |
+| 37 | `codewithkin` | 63 | 140 | [🔗](https://github.com/codewithkin) |
+| 38 | `RHavar` | 63 | 19 | [🔗](https://github.com/RHavar) |
 | 39 | `https-taku` | 63 | 9 | [🔗](https://github.com/https-taku) |
 | 40 | `tongoonamujera` | 63 | 32 | [🔗](https://github.com/tongoonamujera) |
 | 41 | `TaqsBlaze` | 61 | 87 | [🔗](https://github.com/TaqsBlaze) |
@@ -58,7 +58,7 @@ Tracking top GitHub devs in 🇿🇼 Zimbabwe by followers. Updated daily.
 | 47 | `Bshata` | 57 | 9 | [🔗](https://github.com/Bshata) |
 | 48 | `paynow` | 57 | 12 | [🔗](https://github.com/paynow) |
 | 49 | `mchigangawa` | 56 | 43 | [🔗](https://github.com/mchigangawa) |
-| 50 | `ndoubismarck` | 54 | 21 | [🔗](https://github.com/ndoubismarck) |
+| 50 | `ndoubismarck` | 55 | 21 | [🔗](https://github.com/ndoubismarck) |
 | 51 | `ntsingo` | 54 | 9 | [🔗](https://github.com/ntsingo) |
 | 52 | `hbutau` | 53 | 105 | [🔗](https://github.com/hbutau) |
 | 53 | `invincyx` | 52 | 17 | [🔗](https://github.com/invincyx) |
@@ -72,19 +72,19 @@ Tracking top GitHub devs in 🇿🇼 Zimbabwe by followers. Updated daily.
 | 61 | `terencetachiona` | 46 | 29 | [🔗](https://github.com/terencetachiona) |
 | 62 | `tyfahpundo` | 46 | 81 | [🔗](https://github.com/tyfahpundo) |
 | 63 | `AdornChoga` | 45 | 28 | [🔗](https://github.com/AdornChoga) |
-| 64 | `PraiseTechzw` | 45 | 185 | [🔗](https://github.com/PraiseTechzw) |
+| 64 | `PraiseTechzw` | 45 | 187 | [🔗](https://github.com/PraiseTechzw) |
 | 65 | `tate2301` | 45 | 104 | [🔗](https://github.com/tate2301) |
-| 66 | `telthemweb` | 44 | 108 | [🔗](https://github.com/telthemweb) |
-| 67 | `simon-kachepa` | 44 | 26 | [🔗](https://github.com/simon-kachepa) |
-| 68 | `Signas-58` | 44 | 54 | [🔗](https://github.com/Signas-58) |
+| 66 | `Signas-58` | 45 | 54 | [🔗](https://github.com/Signas-58) |
+| 67 | `telthemweb` | 44 | 108 | [🔗](https://github.com/telthemweb) |
+| 68 | `simon-kachepa` | 44 | 26 | [🔗](https://github.com/simon-kachepa) |
 | 69 | `devmelo7` | 44 | 3 | [🔗](https://github.com/devmelo7) |
 | 70 | `tatendatembojnr-code` | 41 | 24 | [🔗](https://github.com/tatendatembojnr-code) |
 | 71 | `MarlvinzW` | 41 | 28 | [🔗](https://github.com/MarlvinzW) |
 | 72 | `lordskyzw` | 40 | 58 | [🔗](https://github.com/lordskyzw) |
 | 73 | `ChikangaTakudzwa` | 39 | 56 | [🔗](https://github.com/ChikangaTakudzwa) |
 | 74 | `mikeyny` | 39 | 66 | [🔗](https://github.com/mikeyny) |
-| 75 | `eisax` | 39 | 196 | [🔗](https://github.com/eisax) |
-| 76 | `tonderaikawere` | 39 | 59 | [🔗](https://github.com/tonderaikawere) |
+| 75 | `tonderaikawere` | 39 | 59 | [🔗](https://github.com/tonderaikawere) |
+| 76 | `eisax` | 39 | 196 | [🔗](https://github.com/eisax) |
 | 77 | `CyprianTinasheAarons` | 39 | 209 | [🔗](https://github.com/CyprianTinasheAarons) |
 | 78 | `gitnyasha` | 38 | 83 | [🔗](https://github.com/gitnyasha) |
 | 79 | `bryanvengwa` | 37 | 64 | [🔗](https://github.com/bryanvengwa) |
