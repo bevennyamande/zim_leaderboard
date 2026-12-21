@@ -5,17 +5,17 @@
 Tracking top GitHub devs in 🇿🇼 Zimbabwe by followers. Updated daily.
 
 <!-- START LEADERBOARD -->
-**Last updated:** 2026-12-20 09:56 UTC  
+**Last updated:** 2026-12-21 11:33 UTC  
 
 | Rank | Username | Followers | Public Repos | Profile |
 |------|----------|-----------|--------------|---------|
-| 1 | `AyuGram` | 6860 | 10 | [🔗](https://github.com/AyuGram) |
-| 2 | `sehmaluva` | 1299 | 39 | [🔗](https://github.com/sehmaluva) |
+| 1 | `AyuGram` | 6866 | 10 | [🔗](https://github.com/AyuGram) |
+| 2 | `sehmaluva` | 1306 | 39 | [🔗](https://github.com/sehmaluva) |
 | 3 | `mrfr8nk` | 625 | 106 | [🔗](https://github.com/mrfr8nk) |
-| 4 | `nelsonnzou-crypt` | 594 | 43 | [🔗](https://github.com/nelsonnzou-crypt) |
-| 5 | `KnowledgeSeeker101-bit` | 471 | 9 | [🔗](https://github.com/KnowledgeSeeker101-bit) |
+| 4 | `nelsonnzou-crypt` | 595 | 43 | [🔗](https://github.com/nelsonnzou-crypt) |
+| 5 | `KnowledgeSeeker101-bit` | 478 | 9 | [🔗](https://github.com/KnowledgeSeeker101-bit) |
 | 6 | `mrxdking` | 257 | 41 | [🔗](https://github.com/mrxdking) |
-| 7 | `kculz` | 203 | 66 | [🔗](https://github.com/kculz) |
+| 7 | `kculz` | 210 | 66 | [🔗](https://github.com/kculz) |
 | 8 | `skyridertk` | 193 | 46 | [🔗](https://github.com/skyridertk) |
 | 9 | `blessing-mufaro` | 187 | 26 | [🔗](https://github.com/blessing-mufaro) |
 | 10 | `alistairholmes` | 183 | 114 | [🔗](https://github.com/alistairholmes) |
@@ -33,7 +33,7 @@ Tracking top GitHub devs in 🇿🇼 Zimbabwe by followers. Updated daily.
 | 22 | `ibnufaqih77` | 101 | 1 | [🔗](https://github.com/ibnufaqih77) |
 | 23 | `ronna` | 100 | 38 | [🔗](https://github.com/ronna) |
 | 24 | `xeroxzen` | 99 | 127 | [🔗](https://github.com/xeroxzen) |
-| 25 | `Amen-Musingarimi` | 92 | 90 | [🔗](https://github.com/Amen-Musingarimi) |
+| 25 | `Amen-Musingarimi` | 93 | 90 | [🔗](https://github.com/Amen-Musingarimi) |
 | 26 | `sibandadonty` | 88 | 3 | [🔗](https://github.com/sibandadonty) |
 | 27 | `123nicky` | 87 | 7 | [🔗](https://github.com/123nicky) |
 | 28 | `Cod3Uchiha` | 85 | 36 | [🔗](https://github.com/Cod3Uchiha) |
@@ -53,32 +53,32 @@ Tracking top GitHub devs in 🇿🇼 Zimbabwe by followers. Updated daily.
 | 42 | `GoldenEye37` | 61 | 46 | [🔗](https://github.com/GoldenEye37) |
 | 43 | `TheGodOfAwesome` | 60 | 173 | [🔗](https://github.com/TheGodOfAwesome) |
 | 44 | `nia-cloud-official` | 60 | 63 | [🔗](https://github.com/nia-cloud-official) |
-| 45 | `Westruva` | 59 | 51 | [🔗](https://github.com/Westruva) |
-| 46 | `phoscoder` | 58 | 46 | [🔗](https://github.com/phoscoder) |
-| 47 | `Bshata` | 57 | 9 | [🔗](https://github.com/Bshata) |
+| 45 | `phoscoder` | 58 | 46 | [🔗](https://github.com/phoscoder) |
+| 46 | `Bshata` | 57 | 9 | [🔗](https://github.com/Bshata) |
+| 47 | `Westruva` | 57 | 51 | [🔗](https://github.com/Westruva) |
 | 48 | `paynow` | 57 | 12 | [🔗](https://github.com/paynow) |
 | 49 | `mchigangawa` | 56 | 43 | [🔗](https://github.com/mchigangawa) |
-| 50 | `ndoubismarck` | 55 | 21 | [🔗](https://github.com/ndoubismarck) |
+| 50 | `ndoubismarck` | 56 | 21 | [🔗](https://github.com/ndoubismarck) |
 | 51 | `ntsingo` | 54 | 9 | [🔗](https://github.com/ntsingo) |
 | 52 | `invincyx` | 53 | 17 | [🔗](https://github.com/invincyx) |
 | 53 | `hbutau` | 53 | 105 | [🔗](https://github.com/hbutau) |
 | 54 | `bevennyamande` | 50 | 166 | [🔗](https://github.com/bevennyamande) |
 | 55 | `Stephanie041996` | 50 | 56 | [🔗](https://github.com/Stephanie041996) |
-| 56 | `TadiwanasheZvidzaRodney` | 49 | 62 | [🔗](https://github.com/TadiwanasheZvidzaRodney) |
-| 57 | `iamstan13y` | 48 | 151 | [🔗](https://github.com/iamstan13y) |
+| 56 | `iamstan13y` | 48 | 151 | [🔗](https://github.com/iamstan13y) |
+| 57 | `TadiwanasheZvidzaRodney` | 48 | 62 | [🔗](https://github.com/TadiwanasheZvidzaRodney) |
 | 58 | `ivanov660` | 47 | 5 | [🔗](https://github.com/ivanov660) |
-| 59 | `VincentMugondora` | 46 | 127 | [🔗](https://github.com/VincentMugondora) |
-| 60 | `cliffordgama` | 46 | 25 | [🔗](https://github.com/cliffordgama) |
-| 61 | `terencetachiona` | 46 | 29 | [🔗](https://github.com/terencetachiona) |
-| 62 | `Signas-58` | 46 | 54 | [🔗](https://github.com/Signas-58) |
+| 59 | `Signas-58` | 47 | 54 | [🔗](https://github.com/Signas-58) |
+| 60 | `VincentMugondora` | 46 | 127 | [🔗](https://github.com/VincentMugondora) |
+| 61 | `cliffordgama` | 46 | 25 | [🔗](https://github.com/cliffordgama) |
+| 62 | `terencetachiona` | 46 | 29 | [🔗](https://github.com/terencetachiona) |
 | 63 | `tyfahpundo` | 46 | 81 | [🔗](https://github.com/tyfahpundo) |
 | 64 | `AdornChoga` | 45 | 28 | [🔗](https://github.com/AdornChoga) |
-| 65 | `PraiseTechzw` | 45 | 188 | [🔗](https://github.com/PraiseTechzw) |
+| 65 | `PraiseTechzw` | 45 | 189 | [🔗](https://github.com/PraiseTechzw) |
 | 66 | `tate2301` | 45 | 104 | [🔗](https://github.com/tate2301) |
 | 67 | `telthemweb` | 44 | 108 | [🔗](https://github.com/telthemweb) |
 | 68 | `simon-kachepa` | 44 | 26 | [🔗](https://github.com/simon-kachepa) |
 | 69 | `devmelo7` | 44 | 3 | [🔗](https://github.com/devmelo7) |
-| 70 | `tatendatembojnr-code` | 41 | 24 | [🔗](https://github.com/tatendatembojnr-code) |
+| 70 | `tatendatembojnr-code` | 42 | 24 | [🔗](https://github.com/tatendatembojnr-code) |
 | 71 | `MarlvinzW` | 41 | 28 | [🔗](https://github.com/MarlvinzW) |
 | 72 | `lordskyzw` | 40 | 58 | [🔗](https://github.com/lordskyzw) |
 | 73 | `ChikangaTakudzwa` | 39 | 56 | [🔗](https://github.com/ChikangaTakudzwa) |
@@ -88,9 +88,9 @@ Tracking top GitHub devs in 🇿🇼 Zimbabwe by followers. Updated daily.
 | 77 | `CyprianTinasheAarons` | 39 | 209 | [🔗](https://github.com/CyprianTinasheAarons) |
 | 78 | `gitnyasha` | 38 | 83 | [🔗](https://github.com/gitnyasha) |
 | 79 | `bryanvengwa` | 37 | 64 | [🔗](https://github.com/bryanvengwa) |
-| 80 | `gwokudasam` | 37 | 287 | [🔗](https://github.com/gwokudasam) |
-| 81 | `KumaloWilson` | 36 | 211 | [🔗](https://github.com/KumaloWilson) |
-| 82 | `bmukorera` | 36 | 29 | [🔗](https://github.com/bmukorera) |
+| 80 | `KumaloWilson` | 36 | 211 | [🔗](https://github.com/KumaloWilson) |
+| 81 | `bmukorera` | 36 | 29 | [🔗](https://github.com/bmukorera) |
+| 82 | `gwokudasam` | 36 | 287 | [🔗](https://github.com/gwokudasam) |
 | 83 | `richard-muvirimi` | 35 | 52 | [🔗](https://github.com/richard-muvirimi) |
 | 84 | `jowner46` | 35 | 0 | [🔗](https://github.com/jowner46) |
 | 85 | `lordememphis` | 35 | 20 | [🔗](https://github.com/lordememphis) |
