@@ -5,15 +5,15 @@
 Tracking top GitHub devs in 🇿🇼 Zimbabwe by followers. Updated daily.
 
 <!-- START LEADERBOARD -->
-**Last updated:** 2026-12-29 12:02 UTC  
+**Last updated:** 2026-12-30 11:35 UTC  
 
 | Rank | Username | Followers | Public Repos | Profile |
 |------|----------|-----------|--------------|---------|
-| 1 | `AyuGram` | 6915 | 10 | [🔗](https://github.com/AyuGram) |
-| 2 | `sehmaluva` | 1296 | 40 | [🔗](https://github.com/sehmaluva) |
-| 3 | `mrfr8nk` | 626 | 112 | [🔗](https://github.com/mrfr8nk) |
+| 1 | `AyuGram` | 6923 | 10 | [🔗](https://github.com/AyuGram) |
+| 2 | `sehmaluva` | 1295 | 40 | [🔗](https://github.com/sehmaluva) |
+| 3 | `mrfr8nk` | 626 | 113 | [🔗](https://github.com/mrfr8nk) |
 | 4 | `nelsonnzou-crypt` | 589 | 43 | [🔗](https://github.com/nelsonnzou-crypt) |
-| 5 | `KnowledgeSeeker101-bit` | 469 | 9 | [🔗](https://github.com/KnowledgeSeeker101-bit) |
+| 5 | `KnowledgeSeeker101-bit` | 468 | 9 | [🔗](https://github.com/KnowledgeSeeker101-bit) |
 | 6 | `mrxdking` | 258 | 41 | [🔗](https://github.com/mrxdking) |
 | 7 | `kculz` | 203 | 66 | [🔗](https://github.com/kculz) |
 | 8 | `skyridertk` | 192 | 46 | [🔗](https://github.com/skyridertk) |
@@ -36,7 +36,7 @@ Tracking top GitHub devs in 🇿🇼 Zimbabwe by followers. Updated daily.
 | 25 | `Amen-Musingarimi` | 92 | 90 | [🔗](https://github.com/Amen-Musingarimi) |
 | 26 | `sibandadonty` | 88 | 3 | [🔗](https://github.com/sibandadonty) |
 | 27 | `123nicky` | 87 | 7 | [🔗](https://github.com/123nicky) |
-| 28 | `Cod3Uchiha` | 85 | 41 | [🔗](https://github.com/Cod3Uchiha) |
+| 28 | `Cod3Uchiha` | 85 | 42 | [🔗](https://github.com/Cod3Uchiha) |
 | 29 | `kukuthecoder` | 84 | 7 | [🔗](https://github.com/kukuthecoder) |
 | 30 | `brighton0102` | 83 | 60 | [🔗](https://github.com/brighton0102) |
 | 31 | `thando544` | 81 | 22 | [🔗](https://github.com/thando544) |
@@ -105,10 +105,10 @@ Tracking top GitHub devs in 🇿🇼 Zimbabwe by followers. Updated daily.
 | 94 | `engbnyarambi` | 32 | 8 | [🔗](https://github.com/engbnyarambi) |
 | 95 | `isheunesutembo` | 32 | 68 | [🔗](https://github.com/isheunesutembo) |
 | 96 | `TendayiKunaka` | 32 | 11 | [🔗](https://github.com/TendayiKunaka) |
-| 97 | `TheArtifulProgrammer` | 32 | 64 | [🔗](https://github.com/TheArtifulProgrammer) |
-| 98 | `immachakata` | 32 | 27 | [🔗](https://github.com/immachakata) |
-| 99 | `Jindantesparda` | 31 | 66 | [🔗](https://github.com/Jindantesparda) |
-| 100 | `johnmugabe` | 31 | 17 | [🔗](https://github.com/johnmugabe) |
+| 97 | `immachakata` | 32 | 27 | [🔗](https://github.com/immachakata) |
+| 98 | `Jindantesparda` | 31 | 66 | [🔗](https://github.com/Jindantesparda) |
+| 99 | `johnmugabe` | 31 | 17 | [🔗](https://github.com/johnmugabe) |
+| 100 | `TinevimboMusingadi` | 31 | 121 | [🔗](https://github.com/TinevimboMusingadi) |
 <!-- END LEADERBOARD -->
 
 > Powered by GitHub Actions + OpenAI braincells
