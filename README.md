@@ -5,17 +5,17 @@
 Tracking top GitHub devs in 🇿🇼 Zimbabwe by followers. Updated daily.
 
 <!-- START LEADERBOARD -->
-**Last updated:** 2027-01-01 12:13 UTC  
+**Last updated:** 2027-01-02 11:07 UTC  
 
 | Rank | Username | Followers | Public Repos | Profile |
 |------|----------|-----------|--------------|---------|
-| 1 | `AyuGram` | 6937 | 10 | [🔗](https://github.com/AyuGram) |
-| 2 | `sehmaluva` | 1294 | 40 | [🔗](https://github.com/sehmaluva) |
+| 1 | `AyuGram` | 6946 | 10 | [🔗](https://github.com/AyuGram) |
+| 2 | `sehmaluva` | 1297 | 40 | [🔗](https://github.com/sehmaluva) |
 | 3 | `mrfr8nk` | 626 | 116 | [🔗](https://github.com/mrfr8nk) |
 | 4 | `nelsonnzou-crypt` | 586 | 43 | [🔗](https://github.com/nelsonnzou-crypt) |
-| 5 | `KnowledgeSeeker101-bit` | 465 | 9 | [🔗](https://github.com/KnowledgeSeeker101-bit) |
+| 5 | `KnowledgeSeeker101-bit` | 466 | 9 | [🔗](https://github.com/KnowledgeSeeker101-bit) |
 | 6 | `mrxdking` | 258 | 41 | [🔗](https://github.com/mrxdking) |
-| 7 | `kculz` | 202 | 66 | [🔗](https://github.com/kculz) |
+| 7 | `kculz` | 203 | 66 | [🔗](https://github.com/kculz) |
 | 8 | `skyridertk` | 194 | 46 | [🔗](https://github.com/skyridertk) |
 | 9 | `blessing-mufaro` | 187 | 26 | [🔗](https://github.com/blessing-mufaro) |
 | 10 | `alistairholmes` | 183 | 114 | [🔗](https://github.com/alistairholmes) |
@@ -31,7 +31,7 @@ Tracking top GitHub devs in 🇿🇼 Zimbabwe by followers. Updated daily.
 | 20 | `NyashaKays` | 102 | 25 | [🔗](https://github.com/NyashaKays) |
 | 21 | `terrameijar` | 101 | 50 | [🔗](https://github.com/terrameijar) |
 | 22 | `ibnufaqih77` | 101 | 1 | [🔗](https://github.com/ibnufaqih77) |
-| 23 | `ronna` | 99 | 38 | [🔗](https://github.com/ronna) |
+| 23 | `ronna` | 98 | 38 | [🔗](https://github.com/ronna) |
 | 24 | `xeroxzen` | 97 | 127 | [🔗](https://github.com/xeroxzen) |
 | 25 | `Amen-Musingarimi` | 92 | 90 | [🔗](https://github.com/Amen-Musingarimi) |
 | 26 | `sibandadonty` | 88 | 3 | [🔗](https://github.com/sibandadonty) |
@@ -46,10 +46,10 @@ Tracking top GitHub devs in 🇿🇼 Zimbabwe by followers. Updated daily.
 | 35 | `PrettyR` | 78 | 10 | [🔗](https://github.com/PrettyR) |
 | 36 | `Dalu-Buhle` | 70 | 21 | [🔗](https://github.com/Dalu-Buhle) |
 | 37 | `RHavar` | 63 | 19 | [🔗](https://github.com/RHavar) |
-| 38 | `tongoonamujera` | 63 | 32 | [🔗](https://github.com/tongoonamujera) |
-| 39 | `codewithkin` | 62 | 140 | [🔗](https://github.com/codewithkin) |
-| 40 | `https-taku` | 62 | 9 | [🔗](https://github.com/https-taku) |
-| 41 | `GoldenEye37` | 62 | 46 | [🔗](https://github.com/GoldenEye37) |
+| 38 | `codewithkin` | 62 | 140 | [🔗](https://github.com/codewithkin) |
+| 39 | `https-taku` | 62 | 9 | [🔗](https://github.com/https-taku) |
+| 40 | `GoldenEye37` | 62 | 46 | [🔗](https://github.com/GoldenEye37) |
+| 41 | `tongoonamujera` | 62 | 32 | [🔗](https://github.com/tongoonamujera) |
 | 42 | `TaqsBlaze` | 61 | 87 | [🔗](https://github.com/TaqsBlaze) |
 | 43 | `TheGodOfAwesome` | 60 | 173 | [🔗](https://github.com/TheGodOfAwesome) |
 | 44 | `phoscoder` | 59 | 46 | [🔗](https://github.com/phoscoder) |
@@ -78,7 +78,7 @@ Tracking top GitHub devs in 🇿🇼 Zimbabwe by followers. Updated daily.
 | 67 | `tyfahpundo` | 45 | 81 | [🔗](https://github.com/tyfahpundo) |
 | 68 | `telthemweb` | 44 | 108 | [🔗](https://github.com/telthemweb) |
 | 69 | `simon-kachepa` | 44 | 26 | [🔗](https://github.com/simon-kachepa) |
-| 70 | `tatendatembojnr-code` | 42 | 24 | [🔗](https://github.com/tatendatembojnr-code) |
+| 70 | `tatendatembojnr-code` | 42 | 25 | [🔗](https://github.com/tatendatembojnr-code) |
 | 71 | `MarlvinzW` | 41 | 28 | [🔗](https://github.com/MarlvinzW) |
 | 72 | `tonderaikawere` | 41 | 59 | [🔗](https://github.com/tonderaikawere) |
 | 73 | `lordskyzw` | 40 | 58 | [🔗](https://github.com/lordskyzw) |
